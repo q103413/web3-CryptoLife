@@ -1,0 +1,21 @@
+{
+  "name": "web3-cryptolife",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5178 --strictPort",
+    "build": "vite build",
+    "test": "npm run build && node test.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "0.468.0",
+    "@web3icons/react": "4.2.1"
+  },
+  "devDependencies": {
+    "vite": "6.4.6",
+    "playwright": "1.56.1"
+  }
+}

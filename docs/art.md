@@ -1,0 +1,11 @@
+# 原创素材
+
+使用内置 imagegen 生成，运行时不需要生成服务。
+
+[room.png](../public/room.png)
+
+Use case: stylized-concept. Extra wide 2.2:1 landscape original 16-bit pixel art game background. A stunning intricately detailed cozy starter home of a young solo crypto trader in a small attic apartment. Side view slight top down like a handcrafted Japanese pixel art simulation game. The room fills entire canvas. Sun-drenched afternoon, dreamy soft gold light with teal shadows. Huge three pane window in center occupying most of upper wall with detailed distant sunlit pastel city skyline, blue sky, fluffy peach and white clouds, birds, skyscrapers. Houseplants and books. Left quarter a cozy teal blanket bed with sleeping orange kitty and wooden shelves, center directly under window a wooden work desk with TWO monitors showing teal and pink price candles and a keyboard, and one small cute pixel-art young adult with messy dark hair and mint hoodie sitting in a swivel chair at the desk, back turned, playing on the PC. Right quarter a tiny glowing computer mining rig with cyan fans on a shelf and retro box speakers. Wood plank floor with sunbeams, yellow patterned rug, plants. Rich crisp visible tiny square pixels, limited warm palette, charming nostalgic visual storytelling, no words, no text, no floating elements, no UI, no border, no speech bubbles or signage.
+
+[faces.png](../public/faces.png)
+
+Use case: stylized-concept. Square atlas of four original chunky SNES pixel art game portraits 2 columns by 2 rows. Four equal square tiles touching edge to edge without gutters, backgrounds completely filled with a single pastel color in each tile. Each contains a front view close-up of one cute relaxed young adult crypto entrepreneur character, head and shoulders, large crisp visible pixel blocks, dark outline, simple dot eyes. Top left: black tousled hair boy wearing mint green hoodie, background butter yellow. Top right: dark purple bob haircut girl in pale yellow hoodie, pink background. Bottom left: dark skin young man with curly hair, headphones, purple hoodie, sky blue background. Bottom right: red haired girl with green cap, white T shirt on mint background. Consistent clean retro 16bit game art, charming faces. No text no icons or borders.

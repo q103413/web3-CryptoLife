@@ -1,38 +1,35 @@
-# Memcached
+# CryptoLife · 从零开始的加密人生
 
-## Dependencies
+像素风单机经营游戏。用 100 美元虚拟现金和一台旧电脑度过 30 天，选择接单、交易、学习、购买矿机等路线。
 
-* libevent, http://www.monkey.org/~provos/libevent/ (libevent-dev)
+![桌面预览](docs/preview.png)
 
-## Environment
+[查看手机布局](docs/mobile.png)
 
-### Linux
+## 本地运行
 
-If using Linux, you need a kernel with epoll.  Sure, libevent will
-work with normal select, but it sucks.
+推荐 Node.js 22.12+ 或 24，安装 npm 后在项目目录执行
 
-epoll isn't in Linux 2.4, but there's a backport at:
+```sh
+npm ci
+npm run dev
+```
 
-    http://www.xmailserver.org/linux-patches/nio-improve.html
+打开 [本地应用](http://127.0.0.1:5178/)。纯前端项目，使用 React、Vite、Lucide、Web3Icons。无需 API 密钥、数据库或登录。数据保存在当前站点的浏览器 localStorage 中，清除站点数据会清除本地进度。
 
-You want the epoll-lt patch (level-triggered).
+## 体验路线
 
-### Mac OS X
+1. 每天有 100 点精力。通过接单获得现金，学习提升报酬，也可以探索空投、休息、撸猫。每 100 经验升一级。点击角色名旁的图标可更换头像和昵称。
+2. 在交易所体验 BTC、ETH、SOL、DOGE 的模拟买卖。行情每天变化。购买矿机和商店道具可以提升生产能力。
+3. 点击总资产查看持仓。净资产包含现金、代币市值和按购买价计算的设备与物品。不可出售的设备无法用于支付生活费。
+4. 在第 5、10、15、20、25 天体验特别事件。可选两种行动，也可跳过。每天结束都会结算被动收入、$10 生活费和随机事件。
+5. 现金不足会提前结束。第 30 天结算时，根据跑车、财富、被动收入和技能等级等判定不同结局。可在设置中重新开始，需再次确认。
 
-If you're using MacOS, you'll want libevent 1.1 or higher to deal with
-a kqueue bug.
+所有资产、交易和收益均为游戏机制，不连接交易所。游戏规则位于 [src/game.js](src/game.js)。
 
-Also, be warned that the -k (mlockall) option to memcached might be
-dangerous when using a large cache.  Just make sure the memcached machines
-don't swap.  memcached does non-blocking network I/O, but not disk.  (it
-should never go to disk, or you've lost the whole point of it)
+[像素场景、头像与生成提示词](docs/art.md)
 
-## Website
+## 构建与测试
 
-* http://www.memcached.org
-
-## Contributing
-
-Want to contribute?  Up-to-date pointers should be at:
-
-* http://contributing.appspot.com/memcached
+- `npm run build` 生成静态目录 `dist/`，可部署到站点根路径。
+- `npm test` 需要本机 Google Chrome。测试自动构建并在独立端口启动预览服务，以隔离的 Playwright 浏览器会话验证桌面端和移动端交互，更新 docs 中的截图。
